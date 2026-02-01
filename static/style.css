@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(90deg, #7ad7f0, #f7b267);
+}
+
+.main {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT BANNER */
+.left {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left img {
+    max-width: 80%;
+}
+
+/* RIGHT CARD */
+.right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    background: #fff;
+    width: 360px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 14px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.predict {
+    background: #007bff;
+    color: white;
+}
+
+.result-fraud {
+    background: #e74c3c;
+    color: white;
+    margin-top: 15px;
+}
+
+.result-legit {
+    background: #2ecc71;
+    color: white;
+    margin-top: 15px;
+}
